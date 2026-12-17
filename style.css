@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Exile&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+
+body{
+  background: url(images/weatherApp.jpg);
+  background-repeat: no-repeat;
+  background-size:cover;
+  
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height: 100vh;
+}
+
+body::before{
+  content: "";
+  position: absolute;
+  width:100%;
+  height:100vh;
+  background: rgb(0, 0, 0, .15);
+  backdrop-filter: blur(5px);
+}
+
+
+.main-container{
+  border:solid black;
+  width: 400px;
+  min-height:500px;
+  background:rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding:30px;
+  display:flex;
+  flex-direction: column;
+}
+
+
+.input-container{
+  position:relative;
+  width: 300px;
+
+}
+
+.cityInput{
+  width: 100%;
+  height: 40px;
+  border-radius:25px;
+  border:none;
+  margin-top:5px;
+  box-sizing: border-box;
+  padding-left:15px;
+  padding-right:30px;
+  margin-bottom: 25px;
+  font-size:1.5rem;
+
+}
+
+.input-container button{
+  position: absolute;
+  right:0;
+  top:5px;
+  transform: none;
+  height:40px;
+  width:40px;
+  padding: 0;
+  border-radius: 25px;
+  border:none;
+  background:none;
+}
+
+.weather-info{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+  color: white;
+}
+
+.location-date-container{
+  display:flex;
+  justify-content: space-between;
+}
+
+.location{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+
+.weather-summary{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+}
+
+.weather-summary span{
+  width: 120px;
+  height:120px;
+}
+
+.weather-icon {
+width: 150px;
+height: 150px; 
+}
+
+.weather-details{
+  width: 100px;
+  gap:10px;
+  display:flex;
+  flex-direction:column;
+  align-items: flex-end;
+}
+.condition{
+  font-size: 1.5rem;
+  white-space: nowrap;
+}
+.temp-info{
+  font-size: 3rem;     
+  line-height: 1;       
+  white-space: nowrap;   
+}
+
+.atmosphericConditions{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding-top: 15px;
+}
+
+.humidity-conditon-container,.wind-condition-container{
+  margin-top:20px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.atmosphericConditions .material-symbols-outlined {
+  font-size: 2rem;
+  width: 2rem;
+  height: 2rem;
+}
+
+.atm-text{
+  display:flex;
+  flex-direction: column;
+}
+
+.atm-text h3{
+  font-size: 1.2rem;
+  opacity: 0.75; 
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.atm-text h2{
+  font-size:1.5rem;
+  font-weight: 700;
+  line-height:1;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.3rem;
+}
+
+/*  Text Decoration  */
+
+.condition, .humidity, .wind {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.condition {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.temp-info, .humidityValue, .windSpeed, .cityName {
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+}
+
+.temp-info {
+  font-size: 2.2rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.humidity, .wind {
+  font-size: 0.75rem;
+}
+
+.cityName {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.cityInput::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}

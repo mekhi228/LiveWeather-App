@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  
+  <main class="main-container">
+    <form class="weatherForm">
+      <div class="input-container">
+      <input type="text" class="cityInput" placeholder="Enter City Name">
+      <button type="submit"><span class="material-symbols-outlined">search</span></button>
+      </div>
+    </form>
+
+    <section class="weather-info">
+    <div class="location-date-container">
+      <div class="location">
+        <span class="material-symbols-outlined ">location_on </span>
+        <h2 class="cityName">Miami</h2>
+      </div>
+      <h3 class="date">Wed, 02/26</h3>
+    </div>
+
+    <div class="weather-summary">
+      <img class="weather-icon" src="https://cdn.jsdelivr.net/gh/basmilius/weather-icons/production/fill/all/cloudy.svg" alt="weather icon">
+        <div class="weather-details">
+        <h1 class="temp-info">82°F</h1>
+        <h3 class="condition">Cloudy</h3>
+      </div>
+    </div>
+
+    <div class="atmosphericConditions">
+      <div class="humidity-conditon-container">
+        <span class="material-symbols-outlined">humidity_mid</span>
+        <div class="atm-text">
+        <h2 class="humidity">Humidity</h2>
+        <h3 class="humidityValue">60%</h3>
+        </div>
+      </div>
+
+      <div class="wind-condition-container">
+        <span class="material-symbols-outlined">air</span>
+        <div class="atm-text">
+        <h2 class="wind">Wind Speed</h2>
+        <h3 class="windSpeed">14 m/s</h3>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  </main> 
+
+
+   
+
+  <script src="index.js"></script>
+</body>
+</html>
